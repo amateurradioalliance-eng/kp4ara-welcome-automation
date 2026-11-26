@@ -9,5 +9,9 @@
   "manual_json_only_authorized": true,
   "weekly_schedule_enabled": true,
   "reference_mode": "live-version-with-immutable-protected-fingerprint",
-  "billing_precondition": "Spark/no linked billing; external administrative audit; disable workflow before any plan/billing change"
+  "billing_precondition": "Spark/no linked billing; external administrative audit; disable workflow before any plan/billing change",
+  "rules_release": {
+    "manifest_files": 35,
+    "protected_sha256": "eefff0e0dff85208e5d27554ecf1ca8c395dd1e2a31332eb9f2782b7e22ea75b"
+  }
 }
