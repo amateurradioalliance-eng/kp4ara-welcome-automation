@@ -13,5 +13,9 @@
   "rules_release": {
     "manifest_files": 35,
     "protected_sha256": "eefff0e0dff85208e5d27554ecf1ca8c395dd1e2a31332eb9f2782b7e22ea75b"
+  },
+  "informational_rules_release": {
+    "manifest_files": 35,
+    "protected_sha256": "f199b39cb5a3509991096d348dd290eb35f6890c6d3dbf05e600a1089ed544aa"
   }
 }
